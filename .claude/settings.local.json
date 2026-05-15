@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType File -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\public\\\\favicon.svg\" -Force)",
+      "PowerShell(New-Item -ItemType File -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\public\\\\icon-192.svg\" -Force)",
+      "PowerShell(New-Item -ItemType File -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\public\\\\icon-512.svg\" -Force)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\src\\\\data\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\src\\\\components\\\\cards\")",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\src\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
+      "Bash(pkill -f \"vite\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\src\\\\hooks\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\Intel\\\\Desktop\\\\speech-therapy-pwa\\\\scripts\")"
+    ]
+  }
+}
